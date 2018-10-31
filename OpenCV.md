@@ -39,7 +39,7 @@ git clone https://github.com/opencv/opencv.git
 git clone https://github.com/opencv/opencv_contrib/
 ```
 
-Build OpenCV with good parameters (Check them). Be aware with the path of OPENCV_EXTRA_MODULES_PATH.
+Build OpenCV with good parameters (Check them). Be aware with the path of `OPENCV_EXTRA_MODULES_PATH`.
 ```
 cd opencv
 mkdir build && cd build
