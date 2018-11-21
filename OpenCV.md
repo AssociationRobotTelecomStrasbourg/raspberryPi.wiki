@@ -36,6 +36,7 @@ pip install numpy scipy
 
 Clone OpenCV and opencv_contrib:
 ```
+sudo apt install git
 git clone https://github.com/opencv/opencv.git
 git clone https://github.com/opencv/opencv_contrib/
 ```
