@@ -8,6 +8,7 @@ Update and upgrade your raspberry.
 ```
 sudo apt update
 sudo apt upgrade
+sudo rpi-update
 ```
 
 Install important tools and libraries.
