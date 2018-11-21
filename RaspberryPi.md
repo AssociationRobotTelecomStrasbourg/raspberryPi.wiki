@@ -1,6 +1,11 @@
 # Raspberry Pi
 
-## Connect with an Ethernet cable
+## SSH with an Ethernet cable
+Begin to enable ssh on remote raspberry pi and your local computer.
+```
+sudo systemctl enable sshd.service
+```
+
 ### Remote
 Modify Raspberry IP with the dhcp file `/etc/dhcpcd.conf` and add
 ```
