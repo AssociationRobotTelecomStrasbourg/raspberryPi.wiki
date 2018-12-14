@@ -23,5 +23,5 @@ static ip_address=10.0.0.10/24
 
 Connect to the Raspberry with
 ```
-ssh -X <user>@<ip>
+ssh -XY <user>@<ip>
 ```
